@@ -1,16 +1,29 @@
-## Hi there 👋
+🚀 DevOps Learning Journey
 
-<!--
-**Simma-Vineeth/Simma-Vineeth** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my DevOps learning journey!
 
-Here are some ideas to get you started:
+📚 Currently Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Cloud Computing
+- AWS
+- Linux
+- Python
+- Git & GitHub
+
+---
+
+📅 Weekly Progress
+
+Week 1
+
+- Cloud Computing
+- AWS Basics
+- Regions
+- Availability Zones
+- EC2 Basics
+
+---
+
+🎯 Goal
+
+To become a skilled DevOps Engineer by building real-world projects and documenting my learning journey.
